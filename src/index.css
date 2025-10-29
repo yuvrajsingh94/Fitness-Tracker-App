@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Global polish */
+html { color-scheme: light dark; }
+body { @apply text-slate-800 dark:text-slate-100; }
+
+/* Smooth color transitions */
+* { @apply transition-colors duration-200; }
+
+/* Nice selection */
+::selection { background: #6366f1; color: white; }
