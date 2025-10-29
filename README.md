@@ -1,3 +1,36 @@
+# 🏋️‍♂️ Fitness Tracker App
+
+A modern **Fitness Tracking Web App** built with **React + Tailwind CSS + Vite**, designed to help users track their workouts, monitor progress, and stay motivated.  
+Clean UI, smooth animations, and local data storage — all packed into one responsive dashboard!
+
+---
+
+## 🚀 Features
+
+- 🧩 **Add Workouts:** Log exercise name, sets, reps, and weight  
+- 📊 **Progress Chart:** Visualize your progress with interactive graphs (Recharts)  
+- 🌗 **Dark / Light Mode:** Beautiful toggle with smooth theme transitions  
+- 💾 **Local Storage Support:** All your data stays safely in your browser  
+- ⚡ **Fast and Lightweight:** Powered by **Vite + Tailwind CSS**  
+- 🎨 **Framer Motion Animations:** Subtle transitions for a premium feel  
+- 📱 **Fully Responsive:** Works perfectly on mobile, tablet, and desktop  
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Description |
+|-------------|-------------|
+| **React.js** | Frontend UI framework |
+| **Vite** | Super-fast development environment |
+| **Tailwind CSS (@tailwindcss/vite)** | Modern utility-first CSS framework |
+| **Recharts** | Data visualization for progress charts |
+| **Framer Motion** | Animation and transitions |
+| **localStorage** | Store user workouts locally |
+
+---
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
